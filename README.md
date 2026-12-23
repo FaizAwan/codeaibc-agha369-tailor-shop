@@ -1,2 +1,5 @@
-# codeaibc-agha369-tailor-shop
-tailor-shop by Muhammad Masna
+# tailor-shop
+
+Built by **Muhammad Masna** with CodeAIBC Studio.
+
+Live website: https://codeaibc.commandercity.org/agha369/tailor-shop/
